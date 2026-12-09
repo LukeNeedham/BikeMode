@@ -38,8 +38,8 @@ class AndroidSignalSender(
                 .setType("audio/mp4")
                 .setPackage(signalPackage)
                 .putExtra(Intent.EXTRA_STREAM, uri)
-                .setClipData(ClipData.newRawUri("", uri))
                 .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK)
+            intent.clipData = ClipData.newRawUri("", uri)
             context.startActivity(intent)
             return withTimeoutOrNull(timeoutMs) { result.await() } ?: false
         } catch (e: ActivityNotFoundException) {
