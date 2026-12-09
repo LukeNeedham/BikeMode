@@ -1,4 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="settings_title">Settings</string>
+    <string name="settings_title">Bike Mode</string>
+    <string name="settings_start">Start Bike Mode</string>
+    <string name="settings_headset_missing">Plug in your wired USB-C earphones first. Bike Mode ends as soon as they are unplugged.</string>
+    <string name="settings_permissions_title">Permissions</string>
+    <string name="settings_aliases">Names and places</string>
+    <string name="settings_aliases_help">One per line: spoken names, Signal contact, address. For example: judith, judy = Judith Smith | 1 Example Road, Town</string>
+    <string name="settings_llm_endpoint">Language model endpoint (chat completions URL)</string>
+    <string name="settings_llm_model">Language model name</string>
+    <string name="settings_llm_api_key">Language model API key</string>
+
+    <string name="permission_microphone">Microphone, to hear you</string>
+    <string name="permission_notification_access">Notification access, to control Spotify</string>
+    <string name="permission_accessibility">Accessibility service, to send Signal voice messages</string>
+    <string name="permission_overlay">Display over other apps, to block touches while Signal is open</string>
+    <string name="permission_battery">Unrestricted battery use, so Bike Mode is never stopped</string>
+    <string name="permission_grant">Grant</string>
+    <string name="permission_granted">Granted</string>
+
+    <string name="speak_not_understood">Sorry, I did not catch that.</string>
+    <string name="speak_record_failed">I could not start recording.</string>
+    <string name="speak_recording_for">Recording a message for %1$s. Press the button to stop.</string>
+    <string name="speak_message_too_short">That message was too short, so I dropped it.</string>
+    <string name="speak_message_recorded">Message recorded, %1$d seconds. Press the button, then say hear it, send it, record again, or cancel.</string>
+    <string name="speak_after_preview">Press the button, then say send it, record again, or cancel.</string>
+    <string name="speak_confirm_help">Press the button, then say hear it, send it, record again, or cancel.</string>
+    <string name="speak_sending">Sending to %1$s.</string>
+    <string name="speak_sent">Sent to %1$s.</string>
+    <string name="speak_send_failed">I could not send it through Signal. The message is kept. Press the button and say send it to try again.</string>
+    <string name="speak_cancelled">Cancelled.</string>
+    <string name="speak_navigating">Navigating to %1$s.</string>
+    <string name="speak_navigation_failed">I could not open Google Maps.</string>
+    <string name="speak_no_music_player">I could not find a music player to ask.</string>
+    <string name="speak_llm_not_configured">The assistant is not set up yet. Add a language model in the settings.</string>
+    <string name="speak_llm_failed">I could not reach the assistant. Check your connection.</string>
 </resources>

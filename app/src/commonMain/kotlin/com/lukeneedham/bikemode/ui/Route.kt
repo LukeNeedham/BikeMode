@@ -10,6 +10,9 @@ sealed interface Route : NavKey {
     data object Settings : Route
 
     @Serializable
+    data object BikeMode : Route
+
+    @Serializable
     data object Debug : Route
 
     @Serializable
@@ -17,4 +20,7 @@ sealed interface Route : NavKey {
 
     @Serializable
     data object Crashes : Route
+
+    @Serializable
+    data object Network : Route
 }

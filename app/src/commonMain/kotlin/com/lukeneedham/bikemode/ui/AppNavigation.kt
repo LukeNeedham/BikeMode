@@ -20,9 +20,11 @@ private val backStackConfig = SavedStateConfiguration {
     serializersModule = SerializersModule {
         polymorphic(NavKey::class) {
             subclass(Route.Settings::class, Route.Settings.serializer())
+            subclass(Route.BikeMode::class, Route.BikeMode.serializer())
             subclass(Route.Debug::class, Route.Debug.serializer())
             subclass(Route.Logs::class, Route.Logs.serializer())
             subclass(Route.Crashes::class, Route.Crashes.serializer())
+            subclass(Route.Network::class, Route.Network.serializer())
         }
     }
 }
@@ -34,7 +36,8 @@ fun AppNavigation() {
 
     NavDisplay(
         backStack = backStack,
-        onBack = { backStack.removeLastOrNull() },
+        // Back never leaves Bike Mode: only unplugging the headset or the exit gesture does
+        onBack = { if (backStack.lastOrNull() != Route.BikeMode) backStack.removeLastOrNull() },
         entryDecorators = listOf(
             rememberSaveableStateHolderNavEntryDecorator(),
             rememberViewModelStoreNavEntryDecorator(),

@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">BikeMode</string>
+    <string name="accessibility_service_description">Only while a Bike Mode voice message is being sent: picks the contact in Signal and taps send. It does nothing in any other app.</string>
 </resources>
